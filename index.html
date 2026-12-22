@@ -1,147 +1,413 @@
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="pt" class="no-js">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#101b2a">
+    <meta name="theme-color" content="#0f127f">
     <meta name="description" content="Portfólio de Gaspar Anteiro, estudante de Engenharia Informática e desenvolvedor web, mobile e desktop.">
     <title>Gaspar Anteiro | Desenvolvedor de Software</title>
     <link rel="icon" type="image/svg+xml" href="Fotos/icon_preview.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <script src="Scrpit.js" defer></script>
+    <script src="Script.js" defer></script>
 </head>
 <body>
-    <header class="site-header">
-        <nav class="navigation page-width" aria-label="Navegação principal">
+    <!-- ===== CABEÇALHO ===== -->
+    <header class="site-header" id="topo">
+        <div class="header-inner">
+            <ul class="header-social" aria-label="Contactos rápidos">
+                <li>
+                    <a class="icon-circle" href="mailto:devgasparanteiro@gmail.com" aria-label="Enviar e-mail">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+                    </a>
+                </li>
+                <li>
+                    <a class="icon-circle" href="https://wa.me/244936615827?text=Ol%C3%A1%20Gaspar%2C%20vim%20pelo%20teu%20portf%C3%B3lio." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2a9.7 9.7 0 0 0-8.4 14.6L2.2 21.8l5.1-1.3A9.7 9.7 0 1 0 12 2.2Zm0 17.7c-1.5 0-2.9-.4-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 19.9Zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8 1c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 4.9 4.9 0 0 0 1 2.6 11.2 11.2 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1l-.5-.2Z"/></svg>
+                    </a>
+                </li>
+                <li>
+                    <a class="icon-circle" href="https://github.com/ganteiro-maker" target="_blank" rel="noopener noreferrer" aria-label="GitHub (abre num novo separador)">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>
+                    </a>
+                </li>
+            </ul>
+
             <a class="brand" href="#inicio" aria-label="Gaspar Anteiro, início">
-                <img src="Fotos/icon_preview.svg" alt="" width="42" height="42">
-                <span>GA<span class="brand-dot">.</span></span>
+                <span class="brand-mark" aria-hidden="true">GA</span>
+                <span class="brand-name">Gaspar Anteiro<span class="brand-dot">.</span></span>
             </a>
-            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menu">
-                <span></span><span></span>
-            </button>
-            <div class="nav-links" id="nav-links">
-                <a href="#sobre">Sobre mim</a>
-                <a href="#competencias">Competências</a>
-                <a href="#percurso">Percurso</a>
-                <a class="nav-contact" href="#contato">Contacto <span aria-hidden="true">↗</span></a>
+
+            <div class="header-actions">
+                <a class="pill pill-small pill-navy header-cta" href="#contato">Vamos conversar</a>
+                <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu">
+                    <span></span><span></span>
+                </button>
             </div>
-        </nav>
+        </div>
     </header>
 
-    <main>
-        <section class="hero page-width" id="inicio" aria-labelledby="hero-title">
-            <div class="hero-copy" data-reveal>
-                <p class="eyebrow"><span class="status-dot"></span> Estudante &amp; desenvolvedor</p>
-                <h1 id="hero-title">Olá, sou<br><span>Gaspar Anteiro.</span></h1>
-                <p class="hero-intro">Transformo curiosidade em código. Sou estudante de Engenharia Informática e desenvolvedor de software, sempre a aprender e a criar.</p>
-                <div class="hero-actions">
-                    <a class="button button-primary" href="#sobre">Conheça o meu percurso <span aria-hidden="true">↓</span></a>
-                    <a class="text-link" href="#contato">Vamos conversar <span aria-hidden="true">↗</span></a>
+    <!-- ===== MENU EM ECRÃ INTEIRO ===== -->
+    <div class="menu-overlay" id="menu-principal" role="dialog" aria-modal="true" aria-label="Menu" aria-hidden="true">
+        <div class="menu-top">
+            <span class="brand-mark brand-mark-light" aria-hidden="true">GA</span>
+            <button class="menu-close" type="button" aria-label="Fechar menu"><span></span><span></span></button>
+        </div>
+        <div class="menu-body">
+            <nav aria-label="Principal">
+                <ul class="menu-links">
+                    <li><a href="#inicio">Início <span aria-hidden="true">↗</span></a></li>
+                    <li><a href="#sobre">Sobre mim <span aria-hidden="true">↗</span></a></li>
+                    <li><a href="#competencias">Competências <span aria-hidden="true">↗</span></a></li>
+                    <li><a href="#projetos">Projetos <span aria-hidden="true">↗</span></a></li>
+                    <li><a href="#percurso">Percurso <span aria-hidden="true">↗</span></a></li>
+                    <li><a href="#contato">Contacto <span aria-hidden="true">↗</span></a></li>
+                </ul>
+            </nav>
+            <div class="menu-aside">
+                <div>
+                    <p class="muted">Tem um projeto ou oportunidade em mente?</p>
+                    <a class="pill pill-white" href="mailto:devgasparanteiro@gmail.com">Enviar e-mail</a>
+                </div>
+                <div>
+                    <p class="label">Contactos</p>
+                    <ul class="menu-contacts">
+                        <li><a href="mailto:devgasparanteiro@gmail.com">devgasparanteiro@gmail.com</a></li>
+                        <li><a href="https://wa.me/244936615827" target="_blank" rel="noopener noreferrer">WhatsApp · +244 936 615 827</a></li>
+                    </ul>
                 </div>
             </div>
-            <div class="hero-art" data-reveal>
-                <img class="hero-portrait" src="Fotos/gaspar-anteiro.jpg" alt="Gaspar Anteiro, retrato de meio corpo">
-                <span class="portrait-caption">GASPAR ANTEIRO <span>·</span> DESENVOLVEDOR</span>
+        </div>
+    </div>
+
+    <main>
+        <!-- ===== HERO ===== -->
+        <section class="hero" id="inicio" aria-labelledby="hero-title">
+            <div class="hero-inner">
+                <div class="hero-copy">
+                    <p class="eyebrow anim-fade-up"><span class="status-dot"></span> Estudante &amp; desenvolvedor</p>
+                    <h1 id="hero-title" class="anim-fade-up" style="--delay:120ms">Olá, sou<br><span>Gaspar Anteiro.</span></h1>
+                    <p class="hero-intro anim-fade-up" style="--delay:240ms">Transformo curiosidade em código. Sou estudante de Engenharia Informática e desenvolvedor de software, sempre a aprender e a criar.</p>
+                    <div class="hero-actions anim-fade-up" style="--delay:360ms">
+                        <a class="pill pill-navy" href="#sobre">Conheça o meu percurso</a>
+                        <a class="pill pill-outline" href="#contato">Vamos conversar</a>
+                    </div>
+                </div>
+                <div class="hero-art">
+                    <div class="hero-photo">
+                        <img src="Fotos/gaspar-anteiro-recorte.png" alt="Gaspar Anteiro, retrato de meio corpo" width="383" height="645" fetchpriority="high">
+                    </div>
+                    <span class="hero-badge"><span class="status-dot"></span> Disponível para projetos</span>
+                </div>
             </div>
             <a class="scroll-note" href="#sobre"><span></span> Deslize para explorar</a>
         </section>
 
-        <section class="intro-band" id="sobre" aria-labelledby="about-title">
-            <div class="page-width intro-layout">
-                <p class="section-index">01 / SOBRE MIM</p>
-                <div class="intro-content" data-reveal>
-                    <h2 id="about-title">Tecnologia é a minha forma de <span>resolver problemas.</span></h2>
-                    <p>Sou apaixonado por desenvolvimento de software e pelo que a tecnologia pode tornar possível. Há cerca de dois anos que programo, desenvolvendo as minhas ideias e construindo experiência a cada projeto.</p>
+        <!-- ===== SOBRE ===== -->
+        <section class="about section" id="sobre" aria-labelledby="about-title">
+            <h2 id="about-title" class="statement" data-reveal>Tecnologia é a minha forma de resolver problemas e de transformar ideias em <span>soluções reais.</span></h2>
+            <p class="lead" data-reveal style="--reveal-delay:100ms">Sou apaixonado por desenvolvimento de software e pelo que a tecnologia pode tornar possível. Há cerca de dois anos que programo, desenvolvendo as minhas ideias e construindo experiência a cada projeto — da web ao mobile e ao desktop.</p>
+            <dl class="stats">
+                <div data-reveal style="--reveal-delay:0ms">
+                    <dt>2+</dt>
+                    <dd>Anos a programar, a estudar e a construir projetos próprios.</dd>
+                </div>
+                <div data-reveal style="--reveal-delay:100ms">
+                    <dt>7</dt>
+                    <dd>Tecnologias no dia a dia: JavaScript, TypeScript, HTML, CSS, Python, PHP e Docker.</dd>
+                </div>
+                <div data-reveal style="--reveal-delay:200ms">
+                    <dt>3</dt>
+                    <dd>Plataformas onde desenvolvo: web, mobile e desktop.</dd>
+                </div>
+                <div data-reveal style="--reveal-delay:300ms">
+                    <dt>∞</dt>
+                    <dd>Vontade de aprender, colaborar e crescer a cada desafio.</dd>
+                </div>
+            </dl>
+        </section>
+
+        <!-- ===== COMPETÊNCIAS ===== -->
+        <section class="skills section section-grey" id="competencias" aria-labelledby="skills-title">
+            <div class="section-head">
+                <div data-reveal>
+                    <h2 id="skills-title" class="section-title">Competências</h2>
+                    <p class="section-sub">Desenvolvo soluções que funcionam em diferentes ecrãs e aproximam pessoas da tecnologia.</p>
+                </div>
+                <div data-reveal style="--reveal-delay:120ms">
+                    <a class="pill pill-navy" href="#contato">Trabalhar comigo</a>
+                </div>
+            </div>
+            <ul class="skill-grid">
+                <li data-reveal style="--reveal-delay:0ms">
+                    <article class="skill-card">
+                        <div class="skill-visual skill-visual-1" aria-hidden="true">
+                            <span class="skill-code">&lt;/&gt;</span>
+                            <span class="skill-num">01</span>
+                        </div>
+                        <div class="skill-body">
+                            <h3>Web</h3>
+                            <p class="skill-meta">JavaScript <i>|</i> TypeScript <i>|</i> HTML <i>|</i> CSS</p>
+                            <p class="skill-desc">Interfaces responsivas, rápidas e acessíveis.</p>
+                        </div>
+                    </article>
+                </li>
+                <li data-reveal style="--reveal-delay:100ms">
+                    <article class="skill-card">
+                        <div class="skill-visual skill-visual-2" aria-hidden="true">
+                            <span class="skill-code">py</span>
+                            <span class="skill-num">02</span>
+                        </div>
+                        <div class="skill-body">
+                            <h3>Automação &amp; segurança</h3>
+                            <p class="skill-meta">Python</p>
+                            <p class="skill-desc">Scripts que poupam tempo e protegem sistemas.</p>
+                        </div>
+                    </article>
+                </li>
+                <li data-reveal style="--reveal-delay:200ms">
+                    <article class="skill-card">
+                        <div class="skill-visual skill-visual-3" aria-hidden="true">
+                            <span class="skill-code">{ }</span>
+                            <span class="skill-num">03</span>
+                        </div>
+                        <div class="skill-body">
+                            <h3>Software &amp; ferramentas</h3>
+                            <p class="skill-meta">PHP <i>|</i> Docker</p>
+                            <p class="skill-desc">Back-end e ambientes prontos a correr.</p>
+                        </div>
+                    </article>
+                </li>
+                <li data-reveal style="--reveal-delay:300ms">
+                    <article class="skill-card">
+                        <div class="skill-visual skill-visual-4" aria-hidden="true">
+                            <span class="skill-code">▢▭▯</span>
+                            <span class="skill-num">04</span>
+                        </div>
+                        <div class="skill-body">
+                            <h3>Plataformas</h3>
+                            <p class="skill-meta">Web <i>|</i> Mobile <i>|</i> Desktop</p>
+                            <p class="skill-desc">Uma ideia, vários ecrãs.</p>
+                        </div>
+                    </article>
+                </li>
+            </ul>
+            <div class="stack" data-reveal>
+                <div class="stack-group">
+                    <h3 class="stack-title">Linguagens</h3>
+                    <ul class="tech-grid">
+                        <li class="tech-tile"><img src="Fotos/icons/javascript.svg" alt="" width="40" height="40" loading="lazy"><span>JavaScript</span></li>
+                        <li class="tech-tile"><img src="Fotos/icons/typescript.svg" alt="" width="40" height="40" loading="lazy"><span>TypeScript</span></li>
+                        <li class="tech-tile"><img src="Fotos/icons/html5.svg" alt="" width="40" height="40" loading="lazy"><span>HTML</span></li>
+                        <li class="tech-tile"><img src="Fotos/icons/css3.svg" alt="" width="40" height="40" loading="lazy"><span>CSS</span></li>
+                        <li class="tech-tile"><img src="Fotos/icons/python.svg" alt="" width="40" height="40" loading="lazy"><span>Python</span></li>
+                        <li class="tech-tile"><img src="Fotos/icons/php.svg" alt="" width="40" height="40" loading="lazy"><span>PHP</span></li>
+                    </ul>
+                </div>
+                <div class="stack-group">
+                    <h3 class="stack-title">Ferramentas</h3>
+                    <ul class="tech-grid">
+                        <li class="tech-tile"><img src="Fotos/icons/docker.svg" alt="" width="40" height="40" loading="lazy"><span>Docker</span></li>
+                        <li class="tech-tile"><img src="Fotos/icons/git.svg" alt="" width="40" height="40" loading="lazy"><span>Git</span></li>
+                        <li class="tech-tile tech-tile-link"><a href="https://github.com/ganteiro-maker" target="_blank" rel="noopener noreferrer" aria-label="Ver o meu perfil no GitHub (abre num novo separador)"><img src="Fotos/icons/github.svg" alt="" width="40" height="40" loading="lazy"><span>GitHub <span aria-hidden="true">↗</span></span></a></li>
+                        <li class="tech-tile"><img src="Fotos/icons/vscode.svg" alt="" width="40" height="40" loading="lazy"><span>VS Code</span></li>
+                        <li class="tech-tile"><img src="Fotos/icons/vitejs.svg" alt="" width="40" height="40" loading="lazy"><span>Vite</span></li>
+                        <li class="tech-tile"><img src="Fotos/icons/linux.svg" alt="" width="40" height="40" loading="lazy"><span>Linux</span></li>
+                    </ul>
                 </div>
             </div>
         </section>
 
-        <section class="journey page-width" id="percurso" aria-labelledby="journey-title">
-            <div class="section-heading" data-reveal>
-                <p class="section-index">02 / PERCURSO</p>
-                <h2 id="journey-title">Uma base para<br><span>continuar a crescer.</span></h2>
+        <!-- ===== PROJETOS ===== -->
+        <section class="projects section" id="projetos" aria-labelledby="projects-title">
+            <div class="section-head">
+                <div data-reveal>
+                    <h2 id="projects-title" class="section-title">Projetos</h2>
+                    <p class="section-sub">Trabalho real, publicado e em uso. Cada projeto é um capítulo do meu crescimento como desenvolvedor.</p>
+                </div>
+                <div data-reveal style="--reveal-delay:120ms">
+                    <a class="pill pill-navy" href="#contato">Propor um projeto</a>
+                </div>
             </div>
-            <div class="journey-details" data-reveal>
-                <article class="journey-item">
-                    <span class="item-marker" aria-hidden="true">01</span>
-                    <div>
-                        <p class="item-label">FORMAÇÃO</p>
+
+            <article class="project-feature" data-reveal>
+                <a class="project-shot" href="https://startcapital.co.ao/" target="_blank" rel="noopener noreferrer" aria-label="Abrir o site Start Capital Angola num novo separador">
+                    <div class="browser">
+                        <div class="browser-bar" aria-hidden="true">
+                            <span></span><span></span><span></span>
+                            <p>startcapital.co.ao</p>
+                        </div>
+                        <div class="browser-view">
+                            <img src="Fotos/projetos/startcapital.jpg" alt="Página inicial do site Start Capital Angola" width="1440" height="900" loading="lazy">
+                        </div>
+                    </div>
+                </a>
+                <div class="project-info">
+                    <p class="project-kind">Site institucional <i>·</i> Em produção</p>
+                    <h3>Start Capital Angola</h3>
+                    <p class="project-desc">Site para uma empresa angolana de contabilidade, fiscalidade e consultoria financeira. Apresenta os serviços, casos de estudo e contactos diretos por WhatsApp, com animações ao scroll e navegação suave.</p>
+                    <ul class="project-tags" aria-label="Tecnologias usadas">
+                        <li><img src="Fotos/icons/html5.svg" alt="" width="18" height="18">HTML</li>
+                        <li><img src="Fotos/icons/css3.svg" alt="" width="18" height="18">CSS</li>
+                        <li><img src="Fotos/icons/javascript.svg" alt="" width="18" height="18">JavaScript</li>
+                        <li><img src="Fotos/icons/vitejs.svg" alt="" width="18" height="18">Vite</li>
+                        <li>GSAP</li>
+                        <li>Lenis</li>
+                    </ul>
+                    <a class="pill pill-navy project-link" href="https://startcapital.co.ao/" target="_blank" rel="noopener noreferrer">Ver site <span aria-hidden="true">↗</span></a>
+                </div>
+            </article>
+        </section>
+
+        <!-- ===== FAIXA DE TECNOLOGIAS ===== -->
+        <section class="marquee-band" aria-label="Tecnologias">
+            <div class="marquee">
+                <ul class="marquee-track">
+                    <li><img src="Fotos/icons/javascript.svg" alt="" width="32" height="32" loading="lazy">JavaScript</li><li><img src="Fotos/icons/typescript.svg" alt="" width="32" height="32" loading="lazy">TypeScript</li><li><img src="Fotos/icons/html5.svg" alt="" width="32" height="32" loading="lazy">HTML</li><li><img src="Fotos/icons/css3.svg" alt="" width="32" height="32" loading="lazy">CSS</li><li><img src="Fotos/icons/python.svg" alt="" width="32" height="32" loading="lazy">Python</li><li><img src="Fotos/icons/php.svg" alt="" width="32" height="32" loading="lazy">PHP</li><li><img src="Fotos/icons/docker.svg" alt="" width="32" height="32" loading="lazy">Docker</li><li><img src="Fotos/icons/git.svg" alt="" width="32" height="32" loading="lazy">Git</li><li><img src="Fotos/icons/vitejs.svg" alt="" width="32" height="32" loading="lazy">Vite</li><li><img src="Fotos/icons/vscode.svg" alt="" width="32" height="32" loading="lazy">VS Code</li><li><img src="Fotos/icons/linux.svg" alt="" width="32" height="32" loading="lazy">Linux</li>
+                </ul>
+                <ul class="marquee-track" aria-hidden="true">
+                    <li><img src="Fotos/icons/javascript.svg" alt="" width="32" height="32" loading="lazy">JavaScript</li><li><img src="Fotos/icons/typescript.svg" alt="" width="32" height="32" loading="lazy">TypeScript</li><li><img src="Fotos/icons/html5.svg" alt="" width="32" height="32" loading="lazy">HTML</li><li><img src="Fotos/icons/css3.svg" alt="" width="32" height="32" loading="lazy">CSS</li><li><img src="Fotos/icons/python.svg" alt="" width="32" height="32" loading="lazy">Python</li><li><img src="Fotos/icons/php.svg" alt="" width="32" height="32" loading="lazy">PHP</li><li><img src="Fotos/icons/docker.svg" alt="" width="32" height="32" loading="lazy">Docker</li><li><img src="Fotos/icons/git.svg" alt="" width="32" height="32" loading="lazy">Git</li><li><img src="Fotos/icons/vitejs.svg" alt="" width="32" height="32" loading="lazy">Vite</li><li><img src="Fotos/icons/vscode.svg" alt="" width="32" height="32" loading="lazy">VS Code</li><li><img src="Fotos/icons/linux.svg" alt="" width="32" height="32" loading="lazy">Linux</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ===== PERCURSO ===== -->
+        <section class="journey section" id="percurso" aria-labelledby="journey-title">
+            <div class="section-head">
+                <div data-reveal>
+                    <h2 id="journey-title" class="section-title">Percurso</h2>
+                    <p class="section-sub">Uma base sólida para continuar a crescer, um projeto de cada vez.</p>
+                </div>
+            </div>
+            <ul class="journey-grid">
+                <li data-reveal style="--reveal-delay:0ms">
+                    <article class="journey-card">
+                        <div class="journey-top">
+                            <span class="chip">Formação</span>
+                            <span class="journey-date">Em curso</span>
+                        </div>
+                        <div class="journey-visual" aria-hidden="true">
+                            <div class="orbit"><span></span></div>
+                            <span class="journey-big">01</span>
+                        </div>
                         <h3>Engenharia Informática</h3>
                         <p>Instituto Superior Deolinda Rodrigues</p>
-                    </div>
-                    <span class="item-date">EM CURSO</span>
-                </article>
-                <article class="journey-item">
-                    <span class="item-marker" aria-hidden="true">02</span>
-                    <div>
-                        <p class="item-label">PRÁTICA</p>
+                    </article>
+                </li>
+                <li data-reveal style="--reveal-delay:100ms">
+                    <article class="journey-card">
+                        <div class="journey-top">
+                            <span class="chip">Prática</span>
+                            <span class="journey-date">2 anos</span>
+                        </div>
+                        <div class="journey-visual" aria-hidden="true">
+                            <div class="orbit orbit-alt"><span></span></div>
+                            <span class="journey-big">02</span>
+                        </div>
                         <h3>Desenvolvimento de software</h3>
                         <p>Do estudo à criação de soluções digitais.</p>
-                    </div>
-                    <span class="item-date">2 ANOS</span>
-                </article>
-            </div>
+                    </article>
+                </li>
+                <li data-reveal style="--reveal-delay:200ms">
+                    <article class="journey-card journey-card-next">
+                        <div class="journey-top">
+                            <span class="chip chip-light">Próximo passo</span>
+                            <span class="journey-date">Agora</span>
+                        </div>
+                        <div class="journey-visual" aria-hidden="true">
+                            <span class="journey-big">→</span>
+                        </div>
+                        <h3>O seu projeto</h3>
+                        <p>Aberto a colaborações, estágios e novas oportunidades.</p>
+                    </article>
+                </li>
+            </ul>
         </section>
 
-        <section class="focus-band" id="competencias" aria-labelledby="focus-title">
-            <div class="page-width focus-layout">
-                <div class="focus-heading" data-reveal>
-                    <p class="section-index">03 / COMPETÊNCIAS</p>
-                    <h2 id="focus-title">Tecnologia<br>que ganha<br><span>forma.</span></h2>
-                    <p class="focus-intro">Desenvolvo soluções para a web, criando experiências que funcionam em diferentes ecrãs e aproximam pessoas da tecnologia.</p>
-                </div>
-                <div class="focus-list" data-reveal>
-                    <article class="focus-item">
-                        <span class="focus-number">01</span>
-                        <div><h3>Web</h3><p>JavaScript · TypeScript · HTML · CSS</p></div>
-                        <span class="focus-symbol" aria-hidden="true">↗</span>
-                    </article>
-                    <article class="focus-item">
-                        <span class="focus-number">02</span>
-                        <div><h3>Automação &amp; segurança</h3><p>Python</p></div>
-                        <span class="focus-symbol" aria-hidden="true">↗</span>
-                    </article>
-                    <article class="focus-item">
-                        <span class="focus-number">03</span>
-                        <div><h3>Software &amp; ferramentas</h3><p>PHP · Docker</p></div>
-                        <span class="focus-symbol" aria-hidden="true">↗</span>
-                    </article>
-                    <article class="focus-item">
-                        <span class="focus-number">04</span>
-                        <div><h3>Plataformas</h3><p>Web · Mobile · Desktop</p></div>
-                        <span class="focus-symbol" aria-hidden="true">↗</span>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <section class="contact page-width" id="contato" aria-labelledby="contact-title" data-reveal>
-            <p class="section-index">04 / PRÓXIMO PASSO</p>
-            <div class="contact-layout">
-                <h2 id="contact-title">Boas ideias começam<br>com uma <span>conversa.</span></h2>
-                <div class="contact-details">
+        <!-- ===== BANDA ESCURA ===== -->
+        <section class="dark-band" aria-labelledby="dark-title">
+            <div class="dark-grid">
+                <div data-reveal>
+                    <h2 id="dark-title">Boas ideias começam<br>com uma conversa</h2>
                     <p>Estou aberto a aprender, colaborar e conversar sobre tecnologia, projetos e oportunidades.</p>
-                    <div class="contact-actions">
-                        <a class="button button-primary" href="mailto:devgasparanteiro@gmail.com">Enviar e-mail <span aria-hidden="true">↗</span></a>
-                        <a class="contact-whatsapp" href="https://wa.me/244936615827?text=Ol%C3%A1%20Gaspar%2C%20vim%20pelo%20teu%20portf%C3%B3lio." target="_blank" rel="noopener noreferrer">WhatsApp <span>+244 936 615 827</span> <span aria-hidden="true">↗</span></a>
+                    <div class="dark-actions">
+                        <a class="pill pill-white" href="mailto:devgasparanteiro@gmail.com">Enviar e-mail</a>
+                        <a class="pill pill-ghost" href="https://wa.me/244936615827?text=Ol%C3%A1%20Gaspar%2C%20vim%20pelo%20teu%20portf%C3%B3lio." target="_blank" rel="noopener noreferrer">Falar no WhatsApp</a>
                     </div>
-                    <a class="contact-email" href="mailto:devgasparanteiro@gmail.com">devgasparanteiro@gmail.com</a>
                 </div>
-            </div>
-            <div class="contact-footer">
-                <span>GASPAR ANTEIRO</span>
-                <span>ENGENHARIA INFORMÁTICA · DESENVOLVIMENTO DE SOFTWARE</span>
-                <a href="#inicio" aria-label="Voltar ao início">Voltar ao topo ↑</a>
+                <div class="sphere-wrap" data-reveal style="--reveal-delay:150ms" aria-hidden="true">
+                    <div class="sphere-glow"></div>
+                    <div class="sphere" id="tech-sphere">
+                        <span class="orb"><img src="Fotos/icons/javascript.svg" alt="" width="48" height="48"><em>JavaScript</em></span>
+                        <span class="orb"><img src="Fotos/icons/typescript.svg" alt="" width="48" height="48"><em>TypeScript</em></span>
+                        <span class="orb"><img src="Fotos/icons/html5.svg" alt="" width="48" height="48"><em>HTML</em></span>
+                        <span class="orb"><img src="Fotos/icons/css3.svg" alt="" width="48" height="48"><em>CSS</em></span>
+                        <span class="orb"><img src="Fotos/icons/python.svg" alt="" width="48" height="48"><em>Python</em></span>
+                        <span class="orb"><img src="Fotos/icons/php.svg" alt="" width="48" height="48"><em>PHP</em></span>
+                        <span class="orb"><img src="Fotos/icons/docker.svg" alt="" width="48" height="48"><em>Docker</em></span>
+                        <span class="orb"><img src="Fotos/icons/git.svg" alt="" width="48" height="48"><em>Git</em></span>
+                        <span class="orb"><img src="Fotos/icons/github.svg" alt="" width="48" height="48"><em>GitHub</em></span>
+                        <span class="orb"><img src="Fotos/icons/vscode.svg" alt="" width="48" height="48"><em>VS Code</em></span>
+                        <span class="orb"><img src="Fotos/icons/vitejs.svg" alt="" width="48" height="48"><em>Vite</em></span>
+                        <span class="orb"><img src="Fotos/icons/linux.svg" alt="" width="48" height="48"><em>Linux</em></span>
+                    </div>
+                </div>
             </div>
         </section>
     </main>
 
-    <footer class="site-footer">
-        <div class="page-width"><span>© <span id="current-year">2026</span> Gaspar Anteiro</span><span>Feito com intenção.</span></div>
+    <!-- ===== RODAPÉ ===== -->
+    <footer class="site-footer" id="contato">
+        <div class="footer-inner">
+            <div class="cta-card" data-reveal>
+                <div class="cta-glow" aria-hidden="true"></div>
+                <div class="cta-text">
+                    <h2>Vamos criar algo juntos?</h2>
+                    <p>Conte-me a sua ideia — respondo o mais breve possível.</p>
+                </div>
+                <a class="pill pill-white cta-button" href="mailto:devgasparanteiro@gmail.com">devgasparanteiro@gmail.com</a>
+            </div>
+
+            <div class="footer-grid" data-reveal>
+                <div>
+                    <span class="brand-mark brand-mark-light" aria-hidden="true">GA</span>
+                    <p class="footer-blurb">Estudante de Engenharia Informática e desenvolvedor de software. Transformo curiosidade em código e ideias em soluções.</p>
+                </div>
+                <nav aria-label="Rodapé">
+                    <h2 class="label">Navegação</h2>
+                    <ul class="footer-list">
+                        <li><a href="#inicio">Início</a></li>
+                        <li><a href="#sobre">Sobre mim</a></li>
+                        <li><a href="#competencias">Competências</a></li>
+                        <li><a href="#projetos">Projetos</a></li>
+                        <li><a href="#percurso">Percurso</a></li>
+                    </ul>
+                </nav>
+                <div>
+                    <h2 class="label">Fale comigo</h2>
+                    <ul class="footer-list">
+                        <li><a href="mailto:devgasparanteiro@gmail.com">E-mail</a></li>
+                        <li><a href="https://wa.me/244936615827" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+                        <li><a href="https://github.com/ganteiro-maker" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h2 class="label">Contacto</h2>
+                    <p class="footer-place">Angola</p>
+                    <a class="footer-mail" href="mailto:devgasparanteiro@gmail.com">devgasparanteiro@gmail.com</a>
+                    <p class="footer-note">+244 936 615 827</p>
+                    <a class="pill pill-white pill-small-lg" href="https://wa.me/244936615827?text=Ol%C3%A1%20Gaspar%2C%20vim%20pelo%20teu%20portf%C3%B3lio." target="_blank" rel="noopener noreferrer">Enviar mensagem</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© <span id="current-year">2026</span> Gaspar Anteiro. Feito com intenção.</p>
+                <a href="#inicio">Voltar ao topo ↑</a>
+            </div>
+        </div>
+        <div class="footer-word" aria-hidden="true">GASPAR ANTEIRO</div>
     </footer>
 </body>
 </html>
